@@ -1,0 +1,23 @@
+# arxiv-digest-agent configuration
+
+keywords:
+  - diffusion
+  - world model
+  - embodied
+  - VLA
+  - planning
+  - video diffusion
+
+# arXiv category filters (empty list means all categories)
+categories:
+  - cs.CV
+  - cs.AI
+  - cs.LG
+  - cs.RO
+
+# Maximum number of papers to fetch per day
+max_papers_per_day: 50
+
+# Output paths
+data_dir: data
+output_dir: out
